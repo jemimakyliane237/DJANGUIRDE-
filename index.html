@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>DJANGUIRDE - Créer un compte</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <div class="card">
+    <div class="logo">
+    <div class="logo-icon">
+        <img src="logo.svg" alt="Logo DJANGUIRDE">
+    </div>
+    <span>DJANGUIRDE</span>
+</div>
+      <h1>Créer un compte</h1>
+      <p class="subtitle">Rejoignez des milliers d'apprenants</p>
+
+      <form>
+        <div class="form-group">
+          <label>Nom complet</label>
+          <input type="text" id="name" placeholder="Nom Prenom">
+        </div>
+
+        <div class="form-group">
+          <label for="email">Adresse email</label>
+          <input type="email" id="email" placeholder="@example.com" required>
+        </div>
+
+        <div class="form-group">
+          <label for="role">Je suis...</label>
+          <select id="role" required>
+            <option value="">Sélectionnez votre profil</option>
+            <option value="eleve">Élève</option>
+            <option value="enseignant">Enseignant</option>
+          </select>
+        </div>
+
+        <div class="form-group">
+          <label for="password">Mot de passe</label>
+            <div class="password-wrapper">
+              <input type="password" id="password" placeholder="********" required>
+              <span class="toggle-password" onclick="togglePassword('password')">
+  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#64748b" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M1 12C1 12 5 4 12 4C19 4 23 12 23 12C23 12 19 20 12 20C5 20 1 12 1 12Z"/>
+    <circle cx="12" cy="12" r="3"/>
+  </svg>
+</span>
+            </div>
+            <small>Minimum 8 caractères</small>
+        </div>
+
+        <div class="form-group">
+          <label for="confirm-password">Confirmer le mot de passe</label>
+           <div class="password-wrapper">
+            <input type="password" id="confirm-password" placeholder="********" required>
+            <span class="toggle-password" onclick="togglePassword('confirm-password')">
+  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#64748b" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M1 12C1 12 5 4 12 4C19 4 23 12 23 12C23 12 19 20 12 20C5 20 1 12 1 12Z"/>
+    <circle cx="12" cy="12" r="3"/>
+  </svg>
+</span>
+           </div>
+        </div>
+
+        <div class="checkbox-group">
+          <input type="checkbox" id="terms">
+          <label for="terms">J'accepte les <a href="#">conditions d'utilisation</a> et la <a href="#">politique de confidentialité</a></label>
+        </div>
+
+        <button type="submit" class="btn-primary">Créer mon compte</button>
+
+        <p class="divider">ou continuer avec</p>
+
+        <div class="social-buttons">
+  <button type="button" class="btn-social">
+    <svg width="18" height="18" viewBox="0 0 48 48">
+      <path fill="#FFC107" d="M43.6 20.5h-1.9V20H24v8h11.3c-1.6 4.3-6 7.5-11.3 7.5-6.6 0-12-5.4-12-12s5.4-12 12-12c2.6 0 5 1 6.8 2.6l6.1-6.1C34.3 4.4 29.5 2.5 24 2.5 11.9 2.5 2.5 11.9 2.5 24S11.9 45.5 24 45.5c12.1 0 21.5-9.4 21.5-21.5 0-1.5-.1-3-.3-4.5z"/>
+      <path fill="#FF3D00" d="M6.3 14.7l4.6 3.4C12.5 14.2 17.8 10 24 10c2.6 0 5 1 6.8 2.6l6.1-6.1C34.3 4.4 29.5 2.5 24 2.5 15.6 2.5 8.3 7.2 6.3 14.7z"/>
+      <path fill="#4CAF50" d="M24 45.5c5.5 0 10.6-2.1 14.4-5.5l-6.6-5.4C29.9 36.2 27.1 37 24 37c-5.3 0-9.7-3.2-11.3-7.5l-4.7 3.7C10.9 40.8 17.1 45.5 24 45.5z"/>
+      <path fill="#1976D2" d="M43.6 20.5h-1.9V20H24v8h11.3c-.9 2.5-2.4 4.6-4.2 6.1l6.6 5.4c3.9-3.6 6.3-8.9 6.3-15.2 0-1.5-.1-3-.3-4.5z"/>
+    </svg>
+    Google
+  </button>
+  
+  <button type="button" class="btn-social">
+    <svg width="18" height="18" viewBox="0 0 24 24" fill="#1877F2">
+      <path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/>
+    </svg>
+    Facebook
+  </button>
+</div>
+
+        <p class="login-link">Vous avez déjà un compte ? <a href="#">Se connecter</a></p>
+      </form>
+    </div>
+  </div>
+</body>
+</html>

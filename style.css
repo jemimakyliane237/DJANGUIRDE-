@@ -1,0 +1,104 @@
+* { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Segoe UI', sans-serif; }
+
+/* 1. FOND DE LA PAGE */
+body {
+  background: linear-gradient(180deg, #f8fafc 0%, #e2e8f0 100%); /* <-- Gris-bleu doux */
+  display: flex; justify-content: center; align-items: center;
+  min-height: 100vh; padding: 20px;
+}
+
+/* 2. LA CARTE */
+.card {
+  background: #ffffff; 
+  border-radius: 16px; 
+  padding: 40px 35px;
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.1); /* <-- Ombre profonde */
+  width: 100%; 
+  max-width: 450px;
+}
+
+.logo {
+    display: flex;
+    align-items: center; /* ça aligne verticalement */
+    justify-content: center; /* ça centre tout le bloc */
+    gap: 10px; /* espace entre logo et texte */
+    color: #2563eb;
+    font-weight: 700;
+    font-size: 24px;
+    margin-bottom: 25px;
+}
+.logo-icon { 
+    width: 40px; 
+    height: 40px; 
+}
+.logo img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    display: block; /* important pour centrer */
+}
+h1 { text-align: center; font-size: 24px; color: #1e293b; margin-bottom: 8px; }
+.subtitle { text-align: center; color: #64748b; font-size: 14px; margin-bottom: 30px; }
+
+.form-group { margin-bottom: 18px; }
+label { display: block; font-size: 14px; font-weight: 500; color: #334155; margin-bottom: 6px; }
+
+input, select { 
+  width: 100%; padding: 12px 14px; border: #e2e8f0; /* bord plus doux */
+  border-radius: 10px; /* coins arrondis */
+  font-size: 14px; 
+  background: #f1f2f3; /* fond gris très clair */
+}
+input:focus, select:focus { 
+  outline: none; border-color: #2563eb; 
+  box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.1); /* <-- Lueur bleue */
+}
+small { font-size: 12px; color: #64748b; }
+
+/* 3. CASE A COCHER ALIGNEE */
+.checkbox-group { 
+  display: flex; align-items: flex-start; gap: 10px; 
+  font-size: 13px; color: #475569; margin: 20px 0; line-height: 1.5;
+}
+.checkbox-group input { width: 16px; height: 16px; margin-top: 3px; flex-shrink: 0; }
+.checkbox-group a { color: #2563eb; text-decoration: none; font-weight: 500; }
+
+/* 4. BOUTON AVEC DEGRADÉ */
+.btn-primary {
+  width: 100%; padding: 14px; 
+  background: linear-gradient(135deg, #0e63ed 0%, #0336a5 100%); /* <-- Le dégradé */
+  color: white; border: none; border-radius: 12px; 
+  font-size: 16px; font-weight: 600; cursor: pointer; 
+  box-shadow: 0 8px 20px rgba(37, 99, 235, 0.3); /* <-- Ombre bleue */
+  margin-bottom: 20px;
+  transition: all 0.2s;
+}
+.btn-primary:hover { transform: translateY(-2px); }
+
+.divider { text-align: center; color: #94a3b8; font-size: 13px; margin: 20px 0; }
+
+.social-buttons { display: flex; gap: 12px; margin-bottom: 20px; }
+.btn-social {
+  flex: 1; display: flex; align-items: center; justify-content: center; gap: 8px;
+  padding: 10px; border: 1px solid #e2e8f0; border-radius: 10px; background: white;
+  font-size: 14px; font-weight: 500; cursor: pointer;
+}
+
+.login-link { text-align: center; font-size: 14px; color: #64748b; }
+.login-link a { color: #2563eb; text-decoration: none; font-weight: 600; } 
+
+/* Oeil */
+.password-wrapper { position: relative; }
+.toggle-password {
+  position: absolute; 
+  right: 12px; 
+  top: 50%; 
+  transform: translateY(-50%);
+  cursor: pointer; 
+  display: flex;
+  opacity: 0.6;
+  transition: opacity 0.2s;
+}
+.toggle-password:hover {
+  opacity: 1; /* devient plus visible au survol */
+}
